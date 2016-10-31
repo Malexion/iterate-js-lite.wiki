@@ -15,8 +15,8 @@ var MyBaseClass = __.class(function(value) {
    }
 });
 
-var MyClass = __.class(function() {
-   MyBaseClass.call(this);
+var MyClass = __.class(function(value) {
+   MyBaseClass.call(this, value);
 }, {
    each: function(func) {
       __.all(this, func);
