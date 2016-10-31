@@ -4,7 +4,7 @@
 * `func` Functional iterator passed (value, key, event).
  * `value` Raw value of the iteration.
  * `key` Respective key under which you can find the value.
- * `event` Event options, { stop: false } allows you to prematurely stop the iteration.
+ * `event` Event options, `{ stop: false }` allows you to prematurely stop the iteration.
 * `[all]` [Optional] param, signifies to not check HasOwnProperty() which is in place for prototype modification protection.
 
 ## Examples
