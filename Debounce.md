@@ -1,7 +1,7 @@
 ## __.debounce(func, [time])
 
-`func` Function to execute at the end of the debounce period.
-`[time]` [Optional] time in ms before execution of the function can happen.
+* `func` Function to execute at the end of the debounce period.
+* `[time]` [Optional] time in ms before execution of the function can happen.
 
 ## Examples
 ```javascript
