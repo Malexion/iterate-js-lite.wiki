@@ -1,7 +1,7 @@
 ## __.count(obj, [func])
 
-`obj` Item to iterate over.
-`[func]` [Optional] function for handling the count, must return a value, if it is null, undefined or NaN it is not counted.
+* `obj` Item to iterate over.
+* `[func]` [Optional] function for handling the count, must return a value, if it is null, undefined or NaN it is not counted.
 
 ## Examples
 ```javascript
