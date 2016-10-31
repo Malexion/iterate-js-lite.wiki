@@ -1,1 +1,1 @@
-## __.[...] Base level defined functions that offer common functionality.
+## __.[...] Base level defined functions with common functionality.
