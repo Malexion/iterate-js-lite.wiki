@@ -1,6 +1,6 @@
 # Common Base Layer Functions
 
-## __.all(obj, func, all)
+* __.all(obj, func, all)
 
 ## __.class(construct, methods, inherit)
 
