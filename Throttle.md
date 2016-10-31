@@ -1,0 +1,1 @@
+## __.throttle(func, time)
