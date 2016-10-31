@@ -7,15 +7,8 @@
  * [Whiteout]()
  * [Capitalize]()
  * [First Word]()
-
 * [Base Functions]()
-
 * [Formats]()
-
 * [Type Detection]()
-
 * [Math]()
-
 * [Generators]()
-
-* [Class Library]()
