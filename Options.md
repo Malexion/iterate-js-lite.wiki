@@ -12,5 +12,5 @@ var mySampleFunction = function(params) {
 
 console.log(mySampleFunction({ foo: 2 }));
 console.log(mySampleFunction({ foo: 'xyz', deep: true }));
-console.log(mySampleFunction()); // checks for the existence of params so you still get the base set.
+console.log(mySampleFunction()); // checks for the existence of params.
 ```
