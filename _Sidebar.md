@@ -1,5 +1,4 @@
 * [Home](https://github.com/Malexion/iterate-js-lite/wiki)
-
 * [String Prototype Functions](https://github.com/Malexion/iterate-js-lite/wiki/String-Functions)
  * replaceAll(str1, str2, ignoreCase)
  * replaceWhile(str1, str2, condition, ignoreCase)
