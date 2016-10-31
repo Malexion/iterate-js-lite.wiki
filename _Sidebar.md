@@ -1,0 +1,3 @@
+* All
+* Class
+* Contains
