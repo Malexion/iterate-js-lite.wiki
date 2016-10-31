@@ -5,6 +5,8 @@
 
 ## Examples
 ```javascript
+console.log(__.contains('a0sfas0fstrf0odsjnf', 'str'));
+
 console.log(__.contains([ 1, 3251, 32, 0], 32));
 
 console.log(__.contains([ 1, 3251, 32, 0], -1));
