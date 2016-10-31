@@ -1,0 +1,1 @@
+Functions added to the string prototype.
