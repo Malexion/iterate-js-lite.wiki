@@ -1,7 +1,7 @@
 ## __.first(obj, [options])
 
 * `obj` Item to iterate over.
-* `[options]` [Optional] Object to modify what this function returns, { keys: false, limit: 1 } is the default.
+* `[options]` [Optional] Object to modify what this function returns, `{ keys: false, limit: 1 }` is the default.
 
 ## Examples
 ```javascript
