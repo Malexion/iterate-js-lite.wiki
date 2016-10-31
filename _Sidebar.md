@@ -10,6 +10,7 @@
 * [Base Functions](https://github.com/Malexion/iterate-js-lite/wiki/Base-Functions)
  * [All](https://github.com/Malexion/iterate-js-lite/wiki/All)
  * [Class](https://github.com/Malexion/iterate-js-lite/wiki/Class)
+ * [Contains](https://github.com/Malexion/iterate-js-lite/wiki/Base-Contains)
  * [Count](https://github.com/Malexion/iterate-js-lite/wiki/Count)
  * [Debounce](https://github.com/Malexion/iterate-js-lite/wiki/Debounce)
  * [Deep All](https://github.com/Malexion/iterate-js-lite/wiki/Deep-All)
