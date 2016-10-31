@@ -10,7 +10,7 @@ var groups = __.group([
    { name: 'Sally', income: 100000 },
    { name: 'Bob', income: 0 },
    { name: 'Jeff', income: 0 },
-   { name: 'Mya', income: 100000 },
+   { name: 'Mya', income: 100000 }
 ], x => x.income);
 
 console.log(groups);
