@@ -2,7 +2,7 @@
 * [String Prototype Functions](https://github.com/Malexion/iterate-js-lite/wiki/String-Functions)
  * [Replace All](https://github.com/Malexion/iterate-js-lite/wiki/Replace-All)
  * [Replace While](https://github.com/Malexion/iterate-js-lite/wiki/Replace-While)
- * [Format]()
+ * [Format](https://github.com/Malexion/iterate-js-lite/wiki/Formats)
  * [Contains]()
  * [Whiteout]()
  * [Capitalize]()
