@@ -1,19 +1,19 @@
 * [Home](https://github.com/Malexion/iterate-js-lite/wiki)
 * [String Prototype Functions](https://github.com/Malexion/iterate-js-lite/wiki/String-Functions)
- * replaceAll
- * replaceWhile
- * format
- * contains
- * whiteout
- * capitalize
- * firstWord
+ * [replaceAll]()
+ * [replaceWhile]()
+ * [format]()
+ * [contains]()
+ * [whiteout]()
+ * [capitalize]()
+ * [firstWord]()
 
-* Base Functions
+* [Base Functions]()
 
-* Formats
+* [Formats]()
 
-* Type Detection
+* [Type Detection]()
 
-* Math
+* [Math]()
 
-* Generators
+* [Generators]()
