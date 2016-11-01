@@ -68,3 +68,6 @@
 * [Generators](https://github.com/Malexion/iterate-js-lite/wiki/Generate)
  * [Guid](https://github.com/Malexion/iterate-js-lite/wiki/Guid)
  * [Password](https://github.com/Malexion/iterate-js-lite/wiki/Password)
+* [Classes](https://github.com/Malexion/iterate-js-lite/wiki/Classes)
+ * [Overwrite](https://github.com/Malexion/iterate-js-lite/wiki/Overwrite)
+ * [Updatable](https://github.com/Malexion/iterate-js-lite/wiki/Updatable)
