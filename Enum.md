@@ -15,6 +15,9 @@ var ENUM = __.enum({
 });
 
 console.log(ENUM.PATH);
+ENUM.PATH += '/extra';
+console.log(ENUM.PATH);
+
 console.log(ENUM.COSTS.CREATEUSER);
 ENUM.COSTS.CREATEUSER += 100;
 console.log(ENUM.COSTS.CREATEUSER);
