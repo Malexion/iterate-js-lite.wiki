@@ -1,4 +1,6 @@
-## Truncate up to a set number of characters and choose the end of truncation indicator.
+## Truncate up to a set number of characters.
+
+Second param is an optional truncation indicator default being: `'...'`
 
 ```javascript
 
