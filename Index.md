@@ -13,4 +13,16 @@ var index = __.index(array, x => x, (x, y) => y);
 
 // I want the array index of value 8 in my array
 var idx = index[8];
+console.log(idx);
+
+array = [
+   { id: 300, name: 'Will' },
+   { id: 0, name: 'Frank' },
+   { id: 5, name: 'Shana' }
+];
+index = __.index(array, x => x.id);
+
+// I want the person with id of 0
+var person = index[0];
+console.log(person);
 ```
