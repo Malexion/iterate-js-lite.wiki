@@ -22,6 +22,7 @@
  * [Fuse](https://github.com/Malexion/iterate-js-lite/wiki/Fuse)
  * [Get Type](https://github.com/Malexion/iterate-js-lite/wiki/Get-Type)
  * [Group](https://github.com/Malexion/iterate-js-lite/wiki/Group)
+ * [Index](https://github.com/Malexion/iterate-js-lite/wiki/Index)
  * [Intersect](https://github.com/Malexion/iterate-js-lite/wiki/Intersect)
  * [Last](https://github.com/Malexion/iterate-js-lite/wiki/Last)
  * [Map](https://github.com/Malexion/iterate-js-lite/wiki/Map)
